@@ -1,0 +1,7 @@
+*
+!/requirements.txt
+!/cnn_kline_pipeline_v1.py
+!/README.md
+!/demo.py
+!/train_close_exec_i40r5_cnn_v1.py
+!/.gitignore
